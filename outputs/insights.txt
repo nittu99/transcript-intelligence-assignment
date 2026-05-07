@@ -1,0 +1,5 @@
+Total negative sentiment meetings: 11
+Most frequent discussion category: Technical Issues
+Technical issue related meetings: 56
+Billing related meetings: 6
+Feature request discussions: 20

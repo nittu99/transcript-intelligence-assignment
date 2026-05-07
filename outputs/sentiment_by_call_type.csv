@@ -1,0 +1,4 @@
+call_type,calls,avg_sentiment,low_sentiment_calls,pct_low_sentiment,avg_duration_min,avg_action_items
+External / Account,40,3.85,10,0.25,38.76,3.95
+Internal,30,3.42,10,0.33,31.36,4.0
+Support,30,2.83,19,0.63,17.98,3.97

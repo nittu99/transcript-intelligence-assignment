@@ -1,0 +1,9 @@
+theme,calls,avg_sentiment,low_sentiment_pct,avg_duration_min,avg_action_items
+Detect Outage / Incident Response,17,2.19,0.94,27.65,4.0
+Backup / Support Reliability Issues,18,2.91,0.72,22.62,3.94
+Renewal / Competitive Risk,14,3.25,0.57,39.04,4.0
+Billing / Commercial Operations,7,3.83,0.14,28.03,3.86
+Identity & Access Management,8,3.94,0.12,33.24,4.0
+Sprint / Engineering Execution,7,3.94,0.0,27.59,4.0
+Audit & Compliance Prep,14,4.07,0.0,29.75,3.93
+Comply v2 Launch & Adoption,15,4.24,0.0,35.71,4.0

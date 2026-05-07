@@ -1,0 +1,17 @@
+
+Transcript Intelligence - Executive Summary
+
+This project analyzes enterprise call transcripts using NLP techniques to identify topic categories, sentiment trends, churn risk signals, and stakeholder-specific business insights.
+
+Key Findings:
+1. Transcript conversations can be grouped into meaningful business categories such as technical issues, billing issues, feature requests, internal operations, and customer success discussions.
+2. Sentiment analysis helps identify customer frustration and operational risk areas.
+3. Churn risk signals can be detected from repeated complaints, pricing concerns, competitor mentions, and negative sentiment.
+4. Stakeholder-specific insights can help support, product, engineering, and customer success teams make better decisions.
+
+Recommendations:
+1. Prioritize recurring negative support themes.
+2. Track churn risk signals from customer conversations.
+3. Use feature request patterns to guide product roadmap planning.
+4. Monitor internal discussions for operational bottlenecks.
+5. Extend this pipeline with embeddings, LLM summarization, and dashboarding for production use.
