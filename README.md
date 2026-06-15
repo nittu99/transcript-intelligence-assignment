@@ -1,4 +1,4 @@
-# Transcript Intelligence Take-Home Assignment
+# Transcript Intelligence
 
 ## Overview
 This project analyzes enterprise call transcripts and turns raw conversation data into structured business insights for product, engineering, support, sales, and customer success leaders.
